@@ -15,3 +15,6 @@
 /app/release
 /app/src/main/assets/
 /app/src/main/res/
+
+# Local debug builds
+/app/debug/
